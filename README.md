@@ -1,6 +1,6 @@
-#CrisisRelief AI 🆘
+# CrisisRelief AI 🆘
 
-###A Self-Correcting Multi-Agent Swarm Turning Web Noise into Verified Life-Safety Action Plans
+### A Self-Correcting Multi-Agent Swarm Turning Web Noise into Verified Life-Safety Action Plans
 
 ![Project Banner](images/banner.png)
 
@@ -10,7 +10,7 @@
 
 🟢 **Deployment Ready**
 
-###🚨 The Problem
+### 🚨 The Problem
 
 **"In the Golden Hour, confusion costs lives."**
 
@@ -24,7 +24,7 @@ The Hallucination Risk: Standard AI chatbots often "guess" answers, which is dan
 
 The Gap: Civilians don't need a chatty bot; they need a Director of Logistics that filters noise and provides a verified plan.
 
-###💡 The Solution
+### 💡 The Solution
 
 CrisisRelief AI is an **autonomous Multi-Agent System** that acts as a "Digital First Responder." Instead of asking the user to search, the system deploys a swarm of agents to:
 
@@ -36,7 +36,7 @@ Synthesize a survival action plan.
 
 **Audit its own work using a Reflexion Loop** to ensure safety compliance.
 
-###🏗️ Architecture
+### 🏗️ Architecture
 
 We utilized the Google Agent Development Kit (ADK) to build a Sequential Multi-Agent Architecture with a Reflexion Loop.
 
@@ -66,7 +66,7 @@ Disaster data is noisy. We implemented a custom ContextManager class to process 
 
 We implemented the Google Agent Development Kit using InMemorySessionService for state management and asyncio runners for non-blocking agent execution.
 
-###💻 Setup & Installation
+### 💻 Setup & Installation
 
 Prerequisites
 
@@ -91,7 +91,7 @@ export GOOGLE_API_KEY="your_api_key_here"
 streamlit run app.py
 
 
-###🐳 Deployment (Docker)
+### 🐳 Deployment (Docker)
 
 This project includes a Dockerfile for easy containerization and deployment to Google Cloud Run.
 
