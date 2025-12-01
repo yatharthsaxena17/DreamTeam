@@ -105,8 +105,8 @@ docker build -t crisis-relief-agent .
 docker run -p 8080:8080 -e GOOGLE_API_KEY="your_key" crisis-relief-agent
 
 
-###🔮 Future Roadmap
+### 🔮 Future Roadmap
 
 Multimodal Damage Assessment: Allow users to upload photos of floodwaters for AI classification.
 
-Parallel Execution: Refactor runners to use asyncio.gather() for faster throughput.
+
